@@ -1,0 +1,7 @@
+{
+  "name": "Nation Forge",
+  "description": "A deep, realistic presidential decision-making simulation where every action reshapes a living nation through AI-driven events, cinematic consequences, and strategic management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
